@@ -1,0 +1,18 @@
+# Deep learning
+tensorflow>=2.12    # Keras : Conv2D, MaxPooling2D, Dense, EarlyStopping
+
+# Manipulation de donnees / Data handling
+numpy
+pandas
+
+# Traitement d'images / Image handling
+pillow              # requis par ImageDataGenerator
+
+# Modelisation complementaire / Supporting modelling
+scikit-learn        # train_test_split, metriques
+
+# Visualisation
+matplotlib
+
+# Notebooks
+jupyter

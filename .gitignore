@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+
+# Environnements virtuels / Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Secrets - NE JAMAIS COMMITER / NEVER COMMIT
+.env
+.env.local
+*.key
+credentials.json
+
+# Bases de donnees locales / Local databases
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/*.log
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Tests & couverture / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# Editeurs / IDEs
+.vscode/
+.idea/
+*.swp
+
+# Systeme / OS
+.DS_Store
+Thumbs.db
+desktop.ini
